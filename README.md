@@ -7,7 +7,7 @@
 
 <p align="center"><a href="https://charme4d.github.io/"><strong>Project Page</strong></a></p>
 
-<p align="center"><a href="https://charme4d.github.io/"><img src="docs/media/overview.webp" width="860" alt="Recorded RGB with projected markers next to CHARME4DGS reconstruction"></a></p>
+<p align="center"><a href="https://charme4d.github.io/"><img src="https://raw.githubusercontent.com/charme4d/charme4d.github.io/main/media/overview.webp" width="860" alt="Recorded RGB with projected markers next to CHARME4DGS reconstruction"></a></p>
 
 <h5 align="center">
   If you like our project, please give us a star ⭐️ for the continuous updates.
